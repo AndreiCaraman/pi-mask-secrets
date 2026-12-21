@@ -1,4 +1,4 @@
-# Pi Local Privacy Gate
+# Pi Mask Secrets
 
 Local privacy gate for Pi. Three detectors run before a provider request:
 
@@ -16,7 +16,7 @@ Assistant text is restored locally in `message_end`; tool input is restored in
 Requires Linux x86-64 (the bundled Betterleaks binary) and Node 22.6 or newer.
 
 ```bash
-ONNXRUNTIME_NODE_INSTALL=skip pi install git:github.com/andreicaramanVY/pi-privacy-gate
+ONNXRUNTIME_NODE_INSTALL=skip pi install git:github.com/AndreiCaraman/pi-mask-secrets
 ```
 
 Git needs authenticated access to the repository. The environment variable skips

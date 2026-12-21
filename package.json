@@ -1,12 +1,12 @@
 {
-  "name": "pi-privacy-gate",
+  "name": "pi-mask-secrets",
   "version": "0.3.0",
   "private": true,
   "type": "module",
   "description": "Local secret and identifier redaction for Pi, with opt-in ONNX PII detection",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/andreicaramanVY/pi-privacy-gate.git"
+    "url": "git+https://github.com/AndreiCaraman/pi-mask-secrets.git"
   },
   "pi": {
     "extensions": ["./index.ts"]
