@@ -1,0 +1,7 @@
+{
+  "//": "privacy-gate config. Re-read at session start and on /pii. Unknown keys and // comments are ignored.",
+  "//enabled": "Arm the gv PII model automatically at session start. Default false: /pii on is explicit. /pii off always wins for the current session.",
+  "enabled": false,
+  "//ortThreads": "ONNX intra-op threads for the gv sidecar (1-64).",
+  "ortThreads": 8
+}

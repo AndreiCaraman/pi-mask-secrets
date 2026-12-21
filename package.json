@@ -1,0 +1,27 @@
+{
+  "name": "pi-privacy-gate",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Local secret and identifier redaction for Pi, with opt-in ONNX PII detection",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andreicaramanVY/pi-privacy-gate.git"
+  },
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "os": ["linux"],
+  "cpu": ["x64"],
+  "scripts": {
+    "test": "node tests/extension.test.mjs && node tests/checksums.test.mjs && node tests/secrets.test.mjs && node tests/tokenizer.test.mjs && node tests/pii.test.mjs && node tests/sidecar.test.mjs",
+    "test:ext": "node tests/extension.test.mjs"
+  },
+  "dependencies": {
+    "@huggingface/tokenizers": "0.2.0",
+    "onnxruntime-node": "1.30.0"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}

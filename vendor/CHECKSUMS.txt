@@ -1,0 +1,9 @@
+# Vendored third-party binaries
+#
+# betterleaks — MIT licensed secret scanner (https://github.com/betterleaks/betterleaks)
+# Version: 1.9.0 (verified: `vendor/betterleaks --version`)
+# Source: betterleaks_1.9.0_linux_x64.tar.gz
+# Upstream tarball sha256 (from the release page):
+#   f8b185a39ffcece2a1ca82bf3a4e7435cd81963ffd16b7a9128daf75f35f6de7  betterleaks_1.9.0_linux_x64.tar.gz
+#
+# 0ace40b41652344608f89967fe93c6caf4faae9a4df20423632c7efb02a4d4e1  betterleaks  (version 1.9.0, linux/x64, executable bit set)
